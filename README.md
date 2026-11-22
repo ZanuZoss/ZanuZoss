@@ -2,7 +2,7 @@
 
 [![ZanuZoss88x31]][Website]
 
-<hr>
+<!-- <hr> -->
 
 <!-- Sponsors section (maybe in the future, who knows...)
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/ZanuZoss?style=flat-square&color=00ff00)](https://github.com/sponsors/ZanuZoss)
@@ -12,7 +12,7 @@
 <!-- Projects section -->
 [![ZanuZossWebsite88x31]][Website]
 
-<hr>
+<!-- <hr> -->
 
 ![Profile Views](https://count.getloli.com/get/@ZanuZoss?theme=rule34)
 
