@@ -10,6 +10,7 @@
 <hr> -->
 
 <!-- Projects section -->
+[![napps.store](https://github.com/ZanuZoss/ZanuZoss/blob/main/Assets/nappsstore-88x31.gif?raw=true)](https://napps.store/)
 [![Themer](https://github.com/ZanuZoss/Themer/raw/main/Assets/Themer-88x31.gif)](https://github.com/ZanuZoss/Themer)
 [![ZanuZossWebsite88x31]][Website]
 <!-- <hr> -->
@@ -18,6 +19,7 @@
 
 </div>
 
+[napps.store]: https://github.com/ZanuZoss/ZanuZoss/blob/main/Assets/nappsstore-88x31.gif?raw=true
 [ZanuZoss88x31]: https://raw.githubusercontent.com/ZanuZoss/ZanuZoss/refs/heads/main/Assets/88x31.png
 [Website]: https://zanuzoss.website/
 [ZanuZossWebsite88x31]: https://raw.githubusercontent.com/ZanuZoss/ZanuZoss/refs/heads/main/Assets/zanuzoss.website.gif
