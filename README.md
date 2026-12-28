@@ -10,8 +10,8 @@
 <hr> -->
 
 <!-- Projects section -->
+[![Themer](https://github.com/ZanuZoss/Themer/raw/main/Assets/Themer-88x31.gif)](https://github.com/ZanuZoss/Themer)
 [![ZanuZossWebsite88x31]][Website]
-
 <!-- <hr> -->
 
 ![Profile Views](https://count.getloli.com/get/@ZanuZoss?theme=rule34)
