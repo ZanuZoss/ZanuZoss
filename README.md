@@ -10,8 +10,8 @@
 <hr> -->
 
 <!-- Projects section -->
-[![napps.store](https://github.com/ZanuZoss/ZanuZoss/blob/main/Assets/nappsstore-88x31.gif?raw=true)](https://napps.store/)
 [![Themer](https://github.com/ZanuZoss/Themer/raw/main/Assets/Themer-88x31.gif)](https://github.com/ZanuZoss/Themer)
+[![napps.store](https://github.com/ZanuZoss/ZanuZoss/blob/main/Assets/nappsstore-88x31.gif?raw=true)](https://napps.store/)
 [![ZanuZossWebsite88x31]][Website]
 <!-- <hr> -->
 
